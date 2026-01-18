@@ -1,0 +1,135 @@
+/* chat Section */
+.chatsection{
+  display: flex;
+  height: 100vh;
+  flex: 1;
+  flex-direction: column;
+  background-color: var(--background-color);
+}
+
+/* Top Section chat area  */
+.topsection{
+  padding: 16px 20px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* empty Screen */
+.headings span {
+  margin-bottom: 8px;
+  display: block;
+  color: var(--color);
+  font-size: 26px;
+}
+
+/* New Chat Message Text or Welcome message */
+.headings {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+.headings span:nth-child(1){
+  font-size: 32px;
+  font-weight: 600;
+}
+.headings span:nth-child(2) {
+  font-size: 22px;
+  opacity: 0.9;
+}
+.headings span:nth-child(3){
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+/* Right side User */
+.userbox {
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+.userbox img{
+  margin-left: 10px;
+  order: 2;
+}
+.userbox p {
+  max-width: 55%;
+  padding: 10px 14px;
+  color: var(--color);
+  background: #2b8a8a;
+  font-size: 14px;
+  line-height: 1.5;
+  border-radius: 16px 0 16px 16px;
+}
+
+/* left side ai */
+.aibox {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+.aibox img {
+  margin-right: 10px;
+}
+.aibox p {
+  max-width: 55%;
+  color: var(--color);
+  background: var(--background-color);
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 0 16px 16px 16px;
+  line-height: 1.5;
+  border: 2px solid var(--btn-background-color);
+}
+
+/* Top Section chat area or input area */
+.bottomsection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid #1f2d30;
+  background-color: var(--background-color);
+}
+
+/* input box */
+.bottomsection input {
+  width: 60%;
+  max-width: 720px;
+  min-width: 280px;
+  padding: 10px 18px;
+  border-radius: 26px;
+  outline: none;
+  border: 2px solid var(--btn-background-color);
+  font-size: 14px;
+}
+
+/* send button */
+#sentbtn {
+  border-radius: 50%;
+  padding: 9px;
+  border: none;
+  color: var(--btn-color);
+  background: var(--btn-background-color);
+  cursor: pointer;
+}
+#sentbtn:hover{
+  background-color: var(--hover-btn-background-color);
+}
+
+/* 3 dot loader  */
+.loader hr{
+  border: none;
+  height: 7px;
+  width: 7px;
+  background: #4ac6c6;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
