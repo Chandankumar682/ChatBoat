@@ -1,5 +1,5 @@
 // Gemini API Key 
-const API_KEY = "AIzaSyBlPFu5GgZvV28QVBo0ItHOWEaI51H14Ds";
+const API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 
 // Check Any model is Available Or Not 
 async function getModel() {
